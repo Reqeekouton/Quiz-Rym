@@ -124,3 +124,29 @@ body {
   font-size: 15px;
   font-weight: 600;
 }
+
+.upload-box {
+  background: #fff;
+  border: 2px dashed #94a3b8;
+  border-radius: 12px;
+  padding: 20px;
+  text-align: center;
+}
+
+.upload-box input[type="file"] {
+  display: none;
+}
+.upload-btn {
+  display: inline-block;
+  padding: 12px 24px;
+  background: #2563eb;
+  color: #fff;
+  border-radius: 10px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+}
+.upload-status {
+  font-size: 13px;
+  margin-top: 10px;
+}
