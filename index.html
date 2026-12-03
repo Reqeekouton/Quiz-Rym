@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>刷题器</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="app-header">
+    <h1 class="app-title">刷题器</h1>
+    <p class="app-subtitle">判断题 · 选择题 · 错题集</p>
+  </header>
+
+  <main class="app-main">
+    <section class="section">
+      <h2 class="section-title">专业</h2>
+      <div class="subject-list" id="subjectList">
+        <!-- 专业按钮由 JS 渲染 -->
+      </div>
+    </section>
+
+    <section class="section">
+      <h2 class="section-title">操作</h2>
+      <div class="action-list">
+        <button class="action-btn primary" id="startExamBtn">开始考试</button>
+        <button class="action-btn" id="wrongBookBtn">错题集</button>
+        <button class="action-btn" id="importBtn">导入题库</button>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2 class="section-title">当前专业</h2>
+      <div class="status-card" id="statusCard">
+        <div class="status-row">
+          <span class="status-label">题库</span>
+          <span class="status-value" id="bankCount">0 道</span>
+        </div>
+        <div class="status-row">
+          <span class="status-label">错题</span>
+          <span class="status-value" id="wrongCount">0 道</span>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
