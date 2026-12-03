@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>答题</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="app-header">
+    <h1 class="app-title" id="pageTitle">答题</h1>
+    <p class="app-subtitle" id="pageSubtitle">加载中...</p>
+  </header>
+
+  <main class="app-main" id="mainContent">
+    <div class="question-card">
+      <div class="question-stem" id="questionStem">加载中...</div>
+      <div class="option-list" id="optionList">
+        <!-- 选项由 JS 渲染 -->
+      </div>
+    </div>
+  </main>
+
+  <footer class="app-footer" id="footerBar">
+    <div class="footer-info">
+      <span id="currentIndex">1</span> / <span id="totalCount">1</span>
+    </div>
+    <button class="action-btn primary" id="nextBtn" disabled>下一题</button>
+  </footer>
+
+  <script src="js/exam.js"></script>
+</body>
+</html>
