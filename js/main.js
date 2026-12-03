@@ -86,8 +86,34 @@ function renderStatus(state) {
 /* ===== 初始化 ===== */
 function init() {
   const state = ensureState();
+  
+  // 1. 渲染初始界面
   renderSubjects(state);
   renderStatus(state);
+
+  // 2. 绑定导入题库按钮跳转
+  const importBtn = document.getElementById('importBtn');
+  if (importBtn) {
+    importBtn.addEventListener('click', () => {
+      location.href = 'import.html';
+    });
+  }
+
+  // 3. 绑定开始考试按钮跳转 (带上 mode=exam 参数)
+  const startExamBtn = document.getElementById('startExamBtn');
+  if (startExamBtn) {
+    startExamBtn.addEventListener('click', () => {
+      location.href = 'exam.html?mode=exam';
+    });
+  }
+
+  // 4. 绑定错题集按钮跳转 (带上 mode=wrong 参数)
+  const wrongBookBtn = document.getElementById('wrongBookBtn');
+  if (wrongBookBtn) {
+    wrongBookBtn.addEventListener('click', () => {
+      location.href = 'exam.html?mode=wrong';
+    });
+  }
 }
 
 document.addEventListener('DOMContentLoaded', init);
