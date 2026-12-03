@@ -1,0 +1,126 @@
+/* ===== 基础 ===== */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 0 16px 32px;
+  font-family: -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif;
+  background: #f5f6f8;
+  color: #1a1a1a;
+}
+
+/* ===== 顶部 ===== */
+.app-header {
+  padding: 24px 0 12px;
+}
+
+.app-title {
+  margin: 0;
+  font-size: 24px;
+  font-weight: 700;
+}
+
+.app-subtitle {
+  margin: 4px 0 0;
+  font-size: 13px;
+  color: #64748b;
+}
+
+/* ===== 区块 ===== */
+.app-main {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.section-title {
+  margin: 0 0 10px;
+  font-size: 14px;
+  font-weight: 600;
+  color: #475569;
+}
+
+/* ===== 专业列表 ===== */
+.subject-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.subject-btn {
+  padding: 10px 16px;
+  font-size: 14px;
+  border: 1px solid #cbd5e1;
+  border-radius: 999px;
+  background: #fff;
+  color: #334155;
+  cursor: pointer;
+}
+
+.subject-btn.active {
+  background: #2563eb;
+  border-color: #2563eb;
+  color: #fff;
+  font-weight: 600;
+}
+
+/* ===== 操作按钮 ===== */
+.action-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.action-btn {
+  width: 100%;
+  padding: 16px;
+  font-size: 16px;
+  font-weight: 600;
+  border: none;
+  border-radius: 12px;
+  background: #fff;
+  color: #1e293b;
+  border: 1px solid #e2e8f0;
+  cursor: pointer;
+}
+
+.action-btn.primary {
+  background: #2563eb;
+  color: #fff;
+  border-color: #2563eb;
+}
+
+.action-btn:active {
+  opacity: 0.8;
+}
+
+/* ===== 状态卡片 ===== */
+.status-card {
+  background: #fff;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  padding: 8px 16px;
+}
+
+.status-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 0;
+}
+
+.status-row + .status-row {
+  border-top: 1px solid #f1f5f9;
+}
+
+.status-label {
+  font-size: 14px;
+  color: #64748b;
+}
+
+.status-value {
+  font-size: 15px;
+  font-weight: 600;
+}
