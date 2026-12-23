@@ -5,13 +5,12 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>导入题库</title>
   <link rel="stylesheet" href="css/style.css">
-  <!-- 引入 mammoth 用于解析 docx -->
   <script src="https://cdn.jsdelivr.net/npm/mammoth@1.8.0/mammoth.browser.min.js"></script>
 </head>
 <body>
   <header class="app-header">
     <h1 class="app-title">导入题库</h1>
-    <p class="app-subtitle">支持 .docx 格式，自动分拣判断题与选择题</p>
+    <p class="app-subtitle">可选：把新的 .docx 复习资料追加到当前科目</p>
   </header>
 
   <main class="app-main">
@@ -26,29 +25,22 @@
     <section class="section">
       <h2 class="section-title">解析结果</h2>
       <div class="status-card">
-        <div class="status-row">
-          <span class="status-label">判断题</span>
-          <span class="status-value" id="judgeCount">0 道</span>
-        </div>
-        <div class="status-row">
-          <span class="status-label">选择题</span>
-          <span class="status-value" id="choiceCount">0 道</span>
-        </div>
-        <div class="status-row">
-          <span class="status-label">解析失败</span>
-          <span class="status-value" id="failCount">0 道</span>
-        </div>
+        <div class="status-row"><span class="status-label">判断题</span><span class="status-value" id="judgeCount">0 道</span></div>
+        <div class="status-row"><span class="status-label">选择题</span><span class="status-value" id="choiceCount">0 道</span></div>
+        <div class="status-row"><span class="status-label">其中多选</span><span class="status-value" id="multiCount">0 道</span></div>
+        <div class="status-row"><span class="status-label">解析失败</span><span class="status-value" id="failCount">0 道</span></div>
       </div>
     </section>
 
     <section class="section">
       <div class="action-list">
-        <button class="action-btn primary" id="saveBtn" disabled>保存到当前专业</button>
-        <button class="action-btn" onclick="location.href='index.html'">返回主页面</button>
+        <button class="action-btn primary" id="saveBtn" disabled>追加到当前科目</button>
+        <button class="action-btn" onclick="location.href='index.html'">返回首页</button>
       </div>
     </section>
   </main>
 
+  <script src="js/questions.js"></script>
   <script src="js/import.js"></script>
 </body>
 </html>
